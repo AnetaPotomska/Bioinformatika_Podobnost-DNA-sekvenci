@@ -1,0 +1,64 @@
+.main-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pill {
+    padding: var(--padding-tiny) var(--padding-small);
+    background-color: var(--secondary-color);
+    border-radius: var(--border-radius);
+}
+
+.label-statistic {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--gap-size-big);
+}
+
+.dashed-hr {
+    border-top: dashed 2px;
+    background-color: transparent
+}
+
+.doted-hr {
+    border-top: dotted 4px;
+    background-color: transparent
+}
+
+.alignment {
+    font-family: monospace;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.sequence {
+    display: flex;
+    word-break: break-word;
+}
+
+.sequence span {
+    padding: var(--padding-tiny) var(--padding-smallest);
+    border-radius: var(--btn-border-radius);
+    text-align: center;
+    margin-right: 2px;
+    font-weight: bold;
+}
+
+.match {
+    background-color: var(--match-bg-color);
+    color: var(--match-text-color);
+}
+
+.mismatch {
+    background-color: var(--mismatch-bg-color);
+    color: var(--mismatch-text-color);
+}
+
+.gap {
+    background-color: var(--gap-bg-color);
+    color: var(--gap-text-color);
+}

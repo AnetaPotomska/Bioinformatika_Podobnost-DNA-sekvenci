@@ -1,0 +1,96 @@
+.form-content {
+    padding-top: 0 var(--padding-small);
+    display: flex;
+    flex-direction: column;
+}
+
+.custom-input {
+    width: 100%;
+    padding: var(--padding-small);
+    resize: vertical;
+    border: 2px solid var(--secondary-color);
+    border-radius: var(--border-radius);
+    color: var(--text-color);
+}
+
+.custom-input:hover {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 5px var(--secondary-color);
+}
+
+.custom-input:focus {
+    border-color: var(--secondary-color);
+    outline: none;
+    box-shadow: 0 0 8px var(--secondary-color);
+}
+
+.button-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: var(--padding-big);
+}
+
+.primary-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    border: none;
+    border-radius: var(--btn-border-radius);
+    cursor: pointer;
+}
+
+.secondary-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    border: none;
+    border-radius: var(--btn-border-radius);
+    cursor: pointer;
+}
+
+.small-btn {
+    padding: var(--padding-smallest) var(--padding-small);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .primary-btn:hover {
+        scale: var(--scale-size-small);
+        transition: var(--transition);
+        background-color: var(--secondary-color);
+    }
+    .secondary-btn:hover {
+        scale: var(--scale-size-small);
+        transition: var(--transition);
+        background-color: var(--secondary-color);
+    }
+}
+
+.fileInput {
+    display: none;
+}
+
+.radio-group {
+    display: flex;
+    flex-direction: row;
+    gap: var(--gap-size-small)
+}
+.radio-option input[type="radio"]:checked {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+.radio-option input[type="radio"]:hover {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 5px var(--secondary-color);
+}
+
+.radio-option input[type="radio"]:focus {
+    outline: none;
+    box-shadow: 0 0 8px var(--secondary-color);
+}
+
+.error-message {
+    color: var(--err-color);
+}

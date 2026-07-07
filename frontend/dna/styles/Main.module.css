@@ -1,0 +1,46 @@
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-size-big);
+}
+
+.grid {
+    display: flex;
+    flex-direction: row;
+    gap: var(--gap-size-big);
+}
+
+.form {
+    flex: 1;
+    max-width: 33.333%;
+}
+
+.output {
+    flex: 2;
+    max-width: 66.666%;
+}
+
+.separator {
+    width: 2px;
+    background-color: var(--primary-color);
+}
+
+@media screen and (max-width: 1400px) {
+    .grid {
+        flex-direction: column;
+    }
+
+    .form {
+        max-width: 100%;
+    }
+
+    .output {
+        max-width: 100%;
+    }
+
+    .separator {
+        height: 2px;
+        width: 100%;
+        background-color: var(--primary-color);
+    }
+}

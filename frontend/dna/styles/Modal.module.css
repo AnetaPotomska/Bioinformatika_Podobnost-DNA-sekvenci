@@ -1,0 +1,6 @@
+.modal-body {
+    max-height: 80vh;
+    overflow-y: auto;
+    padding: var(--padding-small) var(--padding-big) var(--padding-small) var(--padding-big);
+    word-wrap: break-word;
+}

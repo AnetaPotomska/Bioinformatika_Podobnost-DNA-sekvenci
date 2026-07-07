@@ -1,0 +1,101 @@
+:root {
+  --background-color: #fcf1ee;
+  --text-color: #311847;
+  --primary-color: #A675A1;
+  --secondary-color: #CEA2AC;
+  --accent-color: #ba576d;
+  --err-color: #c62828;
+
+
+  --match-text-color: #2e7d32;
+  --match-bg-color: #d4f7d4;
+
+  --mismatch-text-color: #c62828;
+  --mismatch-bg-color: #fddede;
+
+  --gap-text-color: #757575;
+  --gap-bg-color: #e0e0e0;
+
+  --transition: 0.23s ease-in-out;
+
+  --scale-size-small: 105%;
+
+  --gap-size-smallest: 8px;
+  --gap-size-small: 24px;
+  --gap-size-big: 32px;
+
+  --padding-tiny: 2px;
+  --padding-smallest: 4px;
+  --padding-small: 10px;
+  --padding-big: 24px;
+
+  --btn-border-radius: 5px;
+  --border-radius: 10px;
+
+  --ff: Arial, Helvetica, sans-serif;
+  --font-h1: bold clamp(2.5rem, 2.0rem + 1.2vw, 4rem) / 1.0em var(--ff);
+  --font-h2: bold clamp(1.5rem, 1.4rem + 0.5vw, 2rem) / 1.0em var(--ff);
+  --font-h3: clamp(1rem, 0.85rem + 0.5vw, 1.5rem) / 1.0em var(--ff);
+  --font-p: 1rem / 1.5em var(--ff);
+  --font-link: 1rem / 1em var(--ff);
+  --font-small: 0.75rem / 1.5em var(--ff);
+}
+
+
+h1 {
+  font: var(--font-h1);
+}
+
+h2 {
+  font: var(--font-h2);
+}
+
+h3 {
+  font: var(--font-h3);
+}
+
+p {
+  font: var(--font-p);
+}
+
+small {
+  font: var(--font-small);
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  color: var(--text-color);
+  background: var(--background-color);
+  font-family: var(--ff), serif;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+hr {
+  color: var(--accent-color);
+  border-top: 3px solid var(--accent-color);
+  border-radius: var(--border-radius);
+  background-color: var(--accent-color);
+}
+
+i {
+  cursor: pointer;
+}
+
+.pre-line {
+  white-space: pre-line;
+}
